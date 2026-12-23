@@ -1,7 +1,7 @@
 {
- "versao": "1.3.0",
- "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.3.0/bens-capitais-v1.3.0-windows.zip",
- "sha256": "e87756cf1b6b437957d7c48087a2e8058042f0cc1ee7cbc5d2a448b237033644",
- "notas": "v1.3.0: bens alugados da planilha, Servicos, identidade Goulart, WhatsApp fase 1, compromissos/agenda/previsao, Configuracoes concentra suporte/auditoria/importacoes/backup, somente-incluir com aprovacao, dashboard/caixa so administradores + melhorias: alertas de vencimento, fluxo de caixa projetado, anexos por bem/lancamento, reajuste de aluguel, resultado por bem, pacote do contador, backup externo cifrado, 2FA TOTP opcional, conciliacao bancaria OFX/CSV e estatistica em rosca no dashboard. Inclui a v1.2.2 nao publicada.",
+ "versao": "1.4.0",
+ "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.4.0/bens-capitais-v1.4.0-windows.zip",
+ "sha256": "6288dc95424c9e511ba36bf6131da9c9edf429ba49cccdbc18ea00ec8bb20763",
+ "notas": "v1.4.0: cheques recebidos (compensado vira especie no caixa), integracoes bancarias somente leitura Sicredi/Sicoob (desligadas, sem credenciais; Cresol/Sulcredi por OFX/CSV), aba Imoveis interna com Airbnb via iCal, identidade azul/dourado/prata Goularte, dashboard interativo com paineis/detalhamento e previsto x realizado, classificacao em massa de Servicos.",
  "build": "2026-12-23"
 }
