@@ -1,7 +1,7 @@
 {
- "versao": "1.4.0",
- "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.4.0/bens-capitais-v1.4.0-windows.zip",
- "sha256": "6288dc95424c9e511ba36bf6131da9c9edf429ba49cccdbc18ea00ec8bb20763",
- "notas": "v1.4.0: cheques recebidos (compensado vira especie no caixa), integracoes bancarias somente leitura Sicredi/Sicoob (desligadas, sem credenciais; Cresol/Sulcredi por OFX/CSV), aba Imoveis interna com Airbnb via iCal, identidade azul/dourado/prata Goularte, dashboard interativo com paineis/detalhamento e previsto x realizado, classificacao em massa de Servicos.",
- "build": "2026-12-23"
+ "versao": "1.4.1",
+ "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.4.1/bens-capitais-v1.4.1-windows.zip",
+ "sha256": "28e3a8ee8bde6537d33bbacb5280569e5bd1be8aed4dffeadc6df2c58d9bf1b4",
+ "notas": "v1.4.1: correcao de links com prefixo /bens (Novo bem 404), botao Novo imovel na aba Imoveis, Saldos separados da rosca e clicaveis, seletor da rosca corrigido, conferencia completa de telas/cadastros/permissoes/valores/alugueis.",
+ "build": "2026-12-24"
 }
