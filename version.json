@@ -1,7 +1,7 @@
 {
- "versao": "1.5.1",
- "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.5.1/bens-capitais-v1.5.1-windows.zip",
- "sha256": "d9614da46de139b4837f902ec019e6fdb80a826327973e17834b0bfc44dc3aab",
- "notas": "v1.5.1: CEP busca cidade/UF/rua/bairro no ViaCEP sem apagar digitacao em caso de falha, tabelinha de calendario em todos os campos de data, cadastro de imovel em blocos (identificacao/caracteristicas/endereco/locacao), ajuda especifica por tela com indice por permissao, pre-cadastro de inquilinos a partir dos imoveis alugados/recebimentos com previa editavel e idempotencia.",
+ "versao": "1.5.2",
+ "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.5.2/bens-capitais-v1.5.2-windows.zip",
+ "sha256": "bb1647bb64b8027173dd7bc5ebfa51e2ec610a2439456cb61ed0b4ac464883c2",
+ "notas": "v1.5.2: secao Fotos do imovel (enviar/galeria/capa) na tela do imovel e na edicao, reajuste de aluguel por indice oficial IPCA/IGP-M do Banco Central (SGS, 12 meses ate o mes anterior ao aniversario, automatico ou manual com confirmacao, aviso se negativo, historico e auditoria), atalho de ajuda visivel apos Administracao mantendo o discreto, tabelinha de data com voltar/avancar mes corrigidos e seletor de mes/ano, + Novo proprietario sem sair da tela e lista sem pre-cadastros de inquilino.",
  "build": "2026-12-24"
 }
