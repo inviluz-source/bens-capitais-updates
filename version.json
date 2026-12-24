@@ -1,7 +1,7 @@
 {
- "versao": "1.5.0",
- "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.5.0/bens-capitais-v1.5.0-windows.zip",
- "sha256": "562bc257604c2cc2c234790463e6a67b13d3079a31fa1e8dd8bf0a943ee52cfa",
- "notas": "v1.5.0: vinculo inquilino-imovel com conjuge/avalista e contrato, vistoria de entrega/devolucao com fotos, cobranca de danos/depreciacao (pago vira lancamento vinculado), anexos no cadastro com tipo (contrato/identidade/CPF), despesa vinculada ao bem com filtro e totais no imovel, agenda visual mensal com estatistica e calendarios Google/Outlook via iCal (importar somente leitura, exportar assinavel com token; sem OAuth).",
+ "versao": "1.5.1",
+ "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.5.1/bens-capitais-v1.5.1-windows.zip",
+ "sha256": "d9614da46de139b4837f902ec019e6fdb80a826327973e17834b0bfc44dc3aab",
+ "notas": "v1.5.1: CEP busca cidade/UF/rua/bairro no ViaCEP sem apagar digitacao em caso de falha, tabelinha de calendario em todos os campos de data, cadastro de imovel em blocos (identificacao/caracteristicas/endereco/locacao), ajuda especifica por tela com indice por permissao, pre-cadastro de inquilinos a partir dos imoveis alugados/recebimentos com previa editavel e idempotencia.",
  "build": "2026-12-24"
 }
