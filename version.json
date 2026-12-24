@@ -1,7 +1,7 @@
 {
- "versao": "1.4.1",
- "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.4.1/bens-capitais-v1.4.1-windows.zip",
- "sha256": "28e3a8ee8bde6537d33bbacb5280569e5bd1be8aed4dffeadc6df2c58d9bf1b4",
- "notas": "v1.4.1: correcao de links com prefixo /bens (Novo bem 404), botao Novo imovel na aba Imoveis, Saldos separados da rosca e clicaveis, seletor da rosca corrigido, conferencia completa de telas/cadastros/permissoes/valores/alugueis.",
+ "versao": "1.5.0",
+ "urlZip": "https://github.com/inviluz-source/bens-capitais-updates/releases/download/v1.5.0/bens-capitais-v1.5.0-windows.zip",
+ "sha256": "562bc257604c2cc2c234790463e6a67b13d3079a31fa1e8dd8bf0a943ee52cfa",
+ "notas": "v1.5.0: vinculo inquilino-imovel com conjuge/avalista e contrato, vistoria de entrega/devolucao com fotos, cobranca de danos/depreciacao (pago vira lancamento vinculado), anexos no cadastro com tipo (contrato/identidade/CPF), despesa vinculada ao bem com filtro e totais no imovel, agenda visual mensal com estatistica e calendarios Google/Outlook via iCal (importar somente leitura, exportar assinavel com token; sem OAuth).",
  "build": "2026-12-24"
 }
